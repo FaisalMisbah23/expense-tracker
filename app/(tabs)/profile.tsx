@@ -14,7 +14,7 @@ import * as Icons from "phosphor-react-native"
 import React from 'react'
 import { StyleSheet, TouchableOpacity, View } from 'react-native'
 import Animated, { FadeInDown } from 'react-native-reanimated'
-import { getProfileImage } from '../services/imageService'
+import { getProfileImage } from '@/src/services/imageService'
 
 
 const profile = () => {

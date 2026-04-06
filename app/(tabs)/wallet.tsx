@@ -11,7 +11,7 @@ import { useRouter } from 'expo-router'
 import * as Icons from "phosphor-react-native"
 import React from 'react'
 import { FlatList, StyleSheet, TouchableOpacity, View } from 'react-native'
-import useFetchData from '../hooks/useFetchData'
+import useFetchData from '@/src/hooks/useFetchData'
 
 const wallet = () => {
     const router = useRouter();

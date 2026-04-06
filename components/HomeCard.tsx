@@ -1,4 +1,4 @@
-import useFetchData from "@/app/hooks/useFetchData";
+import useFetchData from "@/src/hooks/useFetchData";
 import { colors, spacingX, spacingY } from "@/constants/theme";
 import { useAuth } from "@/contexts/authContext";
 import { WalletType } from "@/types";

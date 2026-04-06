@@ -14,7 +14,7 @@ import { useLocalSearchParams, useRouter } from 'expo-router'
 import * as Icons from "phosphor-react-native"
 import React, { useEffect, useState } from 'react'
 import { ScrollView, StyleSheet, View } from 'react-native'
-import { createOrUpdateWallet, deleteWallet } from '../services/walletService'
+import { createOrUpdateWallet, deleteWallet } from '@/src/services/walletService'
 
 
 const walletModal = () => {

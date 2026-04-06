@@ -2,7 +2,7 @@ import {
     fetchMonthlyStats,
     fetchWeeklyStats,
     fetchYearlyStats,
-} from "@/app/services/transactionService";
+} from "@/src/services/transactionService";
 import Header from "@/components/Header";
 import ScreenWrapper from "@/components/ScreenWrapper";
 import TransactionList from "@/components/TransactionList";

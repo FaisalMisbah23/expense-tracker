@@ -1,4 +1,4 @@
-import { getProfilePath } from '@/app/services/imageService'
+import { getProfilePath } from '@/src/services/imageService'
 import { colors, radius } from '@/constants/theme'
 import { ImageUploadProps } from '@/types'
 import { scale, verticalScale } from '@/utils/styling'

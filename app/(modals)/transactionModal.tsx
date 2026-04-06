@@ -26,8 +26,8 @@ import {
     View,
 } from "react-native";
 import { Dropdown } from "react-native-element-dropdown";
-import useFetchData from "../hooks/useFetchData";
-import { createOrUpdateTransaction, deleteTransaction } from "../services/transactionService";
+import useFetchData from "@/src/hooks/useFetchData";
+import { createOrUpdateTransaction, deleteTransaction } from "@/src/services/transactionService";
 
 const TransactionModal = () => {
     const { user } = useAuth();

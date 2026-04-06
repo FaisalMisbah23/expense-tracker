@@ -80,7 +80,9 @@ const TransactionItem = ({
     handleClick,
 }: TransactionItemProps) => {
     const category =
-        item?.type == "income" ? incomeCategory : expenseCategories[item.category!];
+        item?.type == "income"
+            ? incomeCategory
+            : expenseCategories[item.category!] ?? expenseCategories.others;
     const IconComponent = category?.icon;
     const date = (item?.date as Timestamp).toDate()?.toLocaleDateString("en-US", {
         day: "numeric",

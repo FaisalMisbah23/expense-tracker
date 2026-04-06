@@ -12,7 +12,7 @@ import { limit, orderBy, where } from "firebase/firestore";
 import * as Icons from "phosphor-react-native";
 import React from "react";
 import { ScrollView, StyleSheet, TouchableOpacity, View } from "react-native";
-import useFetchData from "../hooks/useFetchData";
+import useFetchData from "@/src/hooks/useFetchData";
 
 const Home = () => {
     const { user } = useAuth();

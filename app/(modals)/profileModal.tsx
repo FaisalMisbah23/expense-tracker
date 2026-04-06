@@ -15,8 +15,8 @@ import { useRouter } from 'expo-router'
 import * as Icons from "phosphor-react-native"
 import React, { useEffect, useState } from 'react'
 import { ScrollView, StyleSheet, TouchableOpacity, View } from 'react-native'
-import { getProfileImage } from '../services/imageService'
-import { updateUserProfile } from '../services/userService'
+import { getProfileImage } from '@/src/services/imageService'
+import { updateUserProfile } from '@/src/services/userService'
 
 
 const profileModal = () => {
@@ -31,7 +31,15 @@ const profileModal = () => {
 
 
     useEffect(() => {
-        setUserData(user as UserDataType);
+        if (!user) {
+            setUserData({ name: "", image: null });
+            return;
+        }
+
+        setUserData({
+            name: user.name ?? "",
+            image: user.image ?? null,
+        });
     }, [user])
 
     const onsubmit = async () => {
@@ -56,7 +64,7 @@ const profileModal = () => {
             quality: 0.5,
         });
 
-        if (!result.cancelled) {
+        if (!result.canceled) {
             setUserData({ ...userData, image: result.assets[0] });
         }
     }

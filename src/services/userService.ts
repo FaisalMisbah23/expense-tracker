@@ -1,6 +1,6 @@
 import { firestore } from "@/config/firebase";
 import { ResponseType, UserDataType } from "@/types";
-import { doc, updateDoc } from "@firebase/firestore";
+import { doc, updateDoc } from "firebase/firestore";
 import { uploadImageToCloudinary } from "./imageService";
 
 export const updateUserProfile = async (
@@ -8,7 +8,7 @@ export const updateUserProfile = async (
   userData: UserDataType
 ): Promise<ResponseType> => {
   try {
-    if (userData.image.uri) {
+    if (userData.image?.uri) {
       const imageUploadRes = await uploadImageToCloudinary(userData.image, "users");
       if (!imageUploadRes.success) {
         return {

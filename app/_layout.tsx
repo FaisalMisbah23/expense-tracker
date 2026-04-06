@@ -3,17 +3,19 @@ import { Stack } from 'expo-router'
 import React from 'react'
 import { StyleSheet } from 'react-native'
 
-const _layout = () => {
+const RootStack = () => {
     return (
         <Stack screenOptions={{ headerShown: false }}>
             <Stack.Screen
-                name='(modals)/profileModal.tsx'
+                name='(modals)/profileModal'
                 options={{ presentation: "modal" }}
-            /> <Stack.Screen
-                name='(modals)/walletModal.tsx'
+            />
+            <Stack.Screen
+                name='(modals)/walletModal'
                 options={{ presentation: "modal" }}
-            /><Stack.Screen
-                name='(modals)/transactionModal.tsx'
+            />
+            <Stack.Screen
+                name='(modals)/transactionModal'
                 options={{ presentation: "modal" }}
             />
         </Stack>
@@ -23,7 +25,7 @@ const _layout = () => {
 export default function RootLayout() {
     return (
         <AuthProvider>
-            <_layout />
+            <RootStack />
         </AuthProvider>
     )
 }

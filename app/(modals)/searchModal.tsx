@@ -10,7 +10,7 @@ import { useRouter } from "expo-router";
 import { orderBy, where } from "firebase/firestore";
 import React, { useState } from "react";
 import { ScrollView, StyleSheet, View } from "react-native";
-import useFetchData from "../hooks/useFetchData";
+import useFetchData from "@/src/hooks/useFetchData";
 const SearchModal = () => {
     const { user, updateUserData } = useAuth();
     const [loading, setLoading] = useState(false);
